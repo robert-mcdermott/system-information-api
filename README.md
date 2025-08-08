@@ -8,7 +8,7 @@ Install dependencies and run using `uv`:
 
 ```bash
 # Install dependencies (creates/updates .venv automatically)
-uv add fastapi uvicorn[standard] psutil
+uv add fastapi 'uvicorn[standard]' psutil
 
 # Run the app
 uv run uvicorn main:app --host 0.0.0.0 --port 8000 --reload

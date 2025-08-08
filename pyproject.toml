@@ -1,11 +1,11 @@
 [project]
-name = "infoapi"
+name = "system-report"
 version = "0.1.0"
-description = "FastAPI service that reports host system information"
+description = "API that reports host system information"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
   "fastapi>=0.110.0",
   "uvicorn[standard]>=0.29.0",
-  "psutil>=5.9.8"
+  "psutil>=5.9.8",
 ]
