@@ -2,20 +2,16 @@
 
 A simple FastAPI service that reports host system information.
 
-### Run locally
+### Setup and run (uv)
 
-Create a virtual environment and install dependencies:
-
-```bash
-python -m venv .venv
-source .venv/bin/activate
-pip install -e .
-```
-
-Start the server:
+Install dependencies and run using `uv`:
 
 ```bash
-uvicorn main:app --host 0.0.0.0 --port 8000 --reload
+# Install dependencies (creates/updates .venv automatically)
+uv add fastapi uvicorn[standard] psutil
+
+# Run the app
+uv run uvicorn main:app --host 0.0.0.0 --port 8000 --reload
 ```
 
 ### Endpoints
